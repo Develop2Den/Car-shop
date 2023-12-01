@@ -1,8 +1,11 @@
 body {
-  margin: 0 auto;
+    margin: 0 auto;
 }
 .app {
-              text-align: center;
-              align-items: center;
-              color: #ff00ff;
+    text-align: center;
+    align-items: center;
+
+    color: #ff00ff;
 }
+
+//"test": "npx stylelint \"**/*.scss\" --fix && npx stylelint \"**/*.scss\" && npx lint-staged",

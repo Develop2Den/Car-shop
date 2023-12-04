@@ -1,4 +1,5 @@
 {
+  "extends": "stylelint-config-standard",
   "rules": {
     "indentation": 2,
     "max-empty-lines": 1,
@@ -15,3 +16,4 @@
     "string-quotes": "single"
   }
 }
+

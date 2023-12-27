@@ -1,15 +1,9 @@
-import styles from './App.module.scss';
-import Header from './component/Header/Header.jsx';
+import React from 'react';
+import { RouterProvider } from 'react-router-dom';
+import { router } from './routes';
 
 function App() {
-    return (
-        <>
-            <Header />
-            <div className={styles.app}>
-                <h1>ЗДЕСЬ САМЫЕ КРУТЫЕ ТАЧКИ!!!</h1>
-            </div>
-        </>
-    );
+    return <RouterProvider router={router} />;
 }
 
 export default App;

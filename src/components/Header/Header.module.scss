@@ -1,0 +1,86 @@
+@import url("../../styles/mixins");
+@import url("../../styles/variables");
+
+
+.head {
+  background-image: url("../../image/avtom.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: bottom;
+  background-attachment: fixed;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  text-align: center;
+  align-items: center;
+
+  @include content-container;
+}
+
+.headerTitle {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  margin: 1rem;
+}
+
+.title {
+  @include black-font-bold;
+
+  font-weight: normal !important;
+  font-size: $titles-fs;
+  color: red;
+}
+
+.logo {
+  width: 7rem;
+  height: 5rem;
+  margin: 1rem auto;
+}
+
+.headerNav {
+  display: flex;
+  justify-content: flex-start;
+  flex-direction: row;
+}
+
+.headerNavList {
+  color: white;
+  font-size: $subtitles-fs;
+  padding-right: 5rem;
+}
+
+.headerIcon {
+  display: flex;
+  justify-content: flex-start;
+  flex-direction: row;
+}
+
+.headerIconList {
+  padding-right: 4rem;
+  position: relative;
+}
+
+.headerIconLists {
+  padding-right: 4rem;
+  margin-top: 0.2rem;
+  position: relative;
+}
+
+.quantity {
+  position: absolute;
+  top: 0;
+  left: 0;
+  color: white;
+  font-weight: bold;
+  background-color: red;
+  border-radius: 50%;
+  font-size: 1.1rem !important;
+}
+
+.hr {
+  background-color: #30420f;
+  height: 0.2rem;
+}

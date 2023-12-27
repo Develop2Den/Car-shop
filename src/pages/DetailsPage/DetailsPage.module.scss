@@ -1,0 +1,6 @@
+@import url('../../styles/variables');
+@import url('../../styles/mixins');
+
+.main {
+  @include content-container;
+}

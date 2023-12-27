@@ -1,0 +1,157 @@
+[
+  {
+    "id": 1,
+    "name":"Toyota LC 300",
+    "color":"Black",
+    "article":"00-01",
+    "price":"95000",
+    "url":"https://res.cloudinary.com/dibklsolc/image/upload/v1701337523/Cars/Toyota-Land-Cruiser-300.jpg",
+    "cart":{
+      "count":0,
+      "inCart":false
+    },
+    "isFavorite":false
+  },
+  {
+    "id": 2,
+    "name":"Toyota LC Prado",
+    "color":"Black",
+    "article":"00-02",
+    "price":"70000",
+    "url":"https://res.cloudinary.com/dibklsolc/image/upload/v1701337566/Cars/prado_km4nwt.jpg",
+    "cart":{
+      "count":0,
+      "inCart":false
+    },
+    "isFavorite":false
+  },
+  {
+    "id": 3,
+    "name":"Toyota Sequoia",
+    "color":"White",
+    "article":"00-03",
+    "price":"90000",
+    "url":"https://res.cloudinary.com/dibklsolc/image/upload/v1701337566/Cars/toyota-sequoia.jpg",
+    "cart":{
+      "count":0,
+      "inCart":false
+    },
+    "isFavorite":false
+  },
+  {
+    "id": 4,
+    "name":"Mitsubishi Pajero",
+    "color":"Black",
+    "article":"00-04",
+    "price":"60000",
+    "url":"https://res.cloudinary.com/dibklsolc/image/upload/v1701337566/Cars/pajero_vsdiau.jpg",
+    "cart":{
+      "count":0,
+      "inCart":false
+    },
+    "isFavorite":false
+  },
+  {
+    "id": 5,
+    "name":"Nissan Patrol",
+    "color":"Black",
+    "article":"00-05","price":"70000",
+    "url":"https://res.cloudinary.com/dibklsolc/image/upload/v1701337566/Cars/patrol.jpg",
+    "cart":{
+      "count":0,
+      "inCart":false
+    },
+    "isFavorite":false
+  },
+  {
+    "id": 6,
+    "name":"Lincoln Navigator",
+    "color":"Black",
+    "article":"00-06",
+    "price":"100000",
+    "url":"https://res.cloudinary.com/dibklsolc/image/upload/v1701337565/Cars/Lincoln_Navigator.avif",
+    "cart":{
+      "count":0,
+      "inCart":false
+    },
+    "isFavorite":false
+  },
+  {
+    "id": 7,
+    "name":"Cadillac Escalade",
+    "color":"Dark Blue",
+    "article":"00-07",
+    "price":"110000",
+    "url":"https://res.cloudinary.com/dibklsolc/image/upload/v1701337566/Cars/escalade.jpg",
+    "cart":{
+      "count":0,
+    "inCart":false
+    },
+    "isFavorite":false
+  },
+  {
+    "id": 8,
+    "name":"Toyota Hilux",
+    "color":"Grey",
+    "article":"00-08",
+    "price":"50000",
+    "url":"https://res.cloudinary.com/dibklsolc/image/upload/v1702465377/Cars/Toyota-Hilux-Rogue_i1pclb.webp",
+    "cart":{
+      "count":0,
+      "inCart":false
+    },
+    "isFavorite":false
+  },
+  {
+    "id": 9,
+    "name":"Land Rover",
+    "color":"Black",
+    "article":"00-09",
+    "price":"65000",
+    "url":"https://res.cloudinary.com/dibklsolc/image/upload/v1701337565/Cars/land-rover-defender.jpg",
+    "cart":{
+      "count":0,
+      "inCart":false
+    },
+    "isFavorite":false
+  },
+  {
+    "id": 10,
+    "color":"Black",
+    "name":"Mersedes G-Class",
+    "article":"00-10",
+    "price":"125000",
+    "url":"https://res.cloudinary.com/dibklsolc/image/upload/v1701337569/Cars/gelendvagen.png",
+    "cart":{
+      "count":0,
+      "inCart":false
+    },
+    "isFavorite":false
+  },
+  {
+    "id": 11,
+    "name":"GMC Yukon",
+    "color":"Dark Brown",
+    "article":"00-11",
+    "price":"63000",
+    "url":"https://res.cloudinary.com/dibklsolc/image/upload/v1701337566/Cars/yukon_vcmiwg.webp",
+    "cart":{
+      "count":0,
+      "inCart":false
+    },
+    "isFavorite":false
+  },
+  {
+    "id": 12,
+    "name":"GMC Saburban",
+    "color":"Black",
+    "article":"00-12",
+    "price":"95000",
+    "url":"https://res.cloudinary.com/dibklsolc/image/upload/v1701337565/Cars/suburban_c6tk5p.webp",
+    "cart":{
+      "count":0,
+      "inCart":false
+    },
+    "isFavorite":false
+  }
+]

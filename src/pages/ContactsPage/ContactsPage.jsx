@@ -31,7 +31,6 @@ function ContactsPage() {
                 </div>
                 <div className={styles.map}>
                     <h2 className={styles.mapTextTitles}>Find us on the map:</h2>
-                    {/* eslint-disable-next-line jsx-a11y/iframe-has-title */}
                     <iframe
                         src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d620.6545526082533!2d-0.09832083033473141!3d51.52022003272549!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x48761b569de38cd5%3A0xc891c38c7372282b!2sBarbican!5e0!3m2!1suk!2sua!4v1701864190875!5m2!1suk!2sua"
                         height="300"

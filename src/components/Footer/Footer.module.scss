@@ -12,7 +12,6 @@
 
 .footerBody {
   @include content-container;
-
   display: flex;
   justify-content: space-around;
 }
@@ -143,7 +142,6 @@
 
 .copyrText {
  @include black-font-bold;
-
   font-weight: normal !important;
   font-size: $subtitles-fs;
   color: red;

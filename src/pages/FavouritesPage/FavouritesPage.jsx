@@ -25,13 +25,14 @@ function FavouritesPage() {
             return setFavouritesList(elem);
         });
         setFavouritesList(newArr);
+        setIsLoaded(false);
     }, [products]);
 
     const addToCart = (id) => {
         dispatch(showModal(id));
     };
 
-    if (!isLoaded) {
+    if (isLoaded) {
         return (
             <main>
                 <Oval
@@ -112,7 +113,15 @@ function FavouritesPage() {
                         })}
                     </ul>
                 ) : (
-                    <p className={styles.empty}>Add some products to favourites</p>
+                    <>
+                        <p className={styles.empty}>Add some products to favourites</p>
+                        <Link to={`/gallery`} target="_top">
+                            <p className={styles.text}>
+                                <span className={styles.textSpan}>&#10094;&#10094;&#10094;</span>{' '}
+                                Return to gallery
+                            </p>
+                        </Link>
+                    </>
                 )}
             </div>
         </main>

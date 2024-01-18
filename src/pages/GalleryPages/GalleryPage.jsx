@@ -49,7 +49,7 @@ const GalleryPage = () => {
                                 <div className={styles.overlay}>
                                     <p className={styles.overlayText}>More information</p>
                                 </div>
-                                <img className={styles.img} src={url} alt="new-img" />
+                                <img className={styles.img} src={url} alt="img-car" />
                                 <div className={styles.inform}>
                                     <p className={styles.title}>{name}</p>
                                 </div>

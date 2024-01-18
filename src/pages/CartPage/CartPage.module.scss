@@ -23,18 +23,6 @@
     text-align: center;
 }
 
-.img {
-    width: 100%;
-    height: 25vh;
-    border: dimgrey solid 0.1rem;
-}
-
-.inform {
-    display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-}
-
 .title {
     @include arbutus-font-semibold;
     @include sum-size;
@@ -55,7 +43,6 @@
     margin: 0 auto;
     width: max-content;
     font-size: 2rem;
-    height: 46.5vh;
 }
 
 .list {
@@ -81,6 +68,18 @@
     box-shadow: 0 0 15px rgb(0 0 0 / 70%);
 }
 
+.imgContainer {
+    width: 33%;
+    position: relative;
+}
+
+.img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border: dimgrey solid 0.1rem;
+}
+
 .btnsBlock {
     display: flex;
     justify-content: space-evenly;
@@ -102,6 +101,7 @@
 .btn {
     background-color: antiquewhite;
     margin-right: 2rem;
+    margin-left: 2rem;
 }
 
 .btnCheck {
@@ -111,9 +111,68 @@
     color: red;
 }
 
+.inform {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.totalPrice {
+    border: 0.1rem solid gray;
+    border-radius: 0.5rem;
+    background-color: blanchedalmond;
+    padding: 0 4rem;
+    margin-bottom: 2rem;
+
+    @include black-font-bold;
+    @include sum-size;
+
+    color: black;
+}
+
+.sum {
+    color: green;
+}
+
+.text {
+    @include arbutus-font-semibold;
+    @include sum-size;
+
+    margin-bottom: 19.5rem;
+}
+
+.textSpan {
+    color: red;
+}
+
 .loader {
     justify-content: center;
     align-items: center;
     height: 70vh;
     opacity: 0.7;
+}
+
+@media only screen and (max-width: $bp-medium) {
+    .listItem {
+        border: none;
+        flex-direction: column;
+    }
+
+    .imgContainer {
+        width: 100%;
+    }
+
+    .img {
+        height: auto;
+    }
+
+    .btn {
+        margin-top: 2rem;
+    }
+}
+
+@media only screen and (max-width: $bp-small) {
+    .img {
+        height: auto;
+    }
 }

@@ -5,7 +5,7 @@
     "color":"Black",
     "article":"00-01",
     "price":"95000",
-    "url":"https://res.cloudinary.com/dibklsolc/image/upload/v1701337523/Cars/Toyota-Land-Cruiser-300.jpg",
+    "url":"https://res.cloudinary.com/dibklsolc/image/upload/v1704363623/Cars/Toyota-Land-Cruiser_aupk14.jpg",
     "cart":{
       "count":0,
       "inCart":false
@@ -18,7 +18,7 @@
     "color":"Black",
     "article":"00-02",
     "price":"70000",
-    "url":"https://res.cloudinary.com/dibklsolc/image/upload/v1701337566/Cars/prado_km4nwt.jpg",
+    "url":"https://res.cloudinary.com/dibklsolc/image/upload/v1704363621/Cars/prado_mly6fi.jpg",
     "cart":{
       "count":0,
       "inCart":false
@@ -31,7 +31,7 @@
     "color":"White",
     "article":"00-03",
     "price":"90000",
-    "url":"https://res.cloudinary.com/dibklsolc/image/upload/v1701337566/Cars/toyota-sequoia.jpg",
+    "url":"https://res.cloudinary.com/dibklsolc/image/upload/v1704363620/Cars/toyota-sequoia_putotm.jpg",
     "cart":{
       "count":0,
       "inCart":false
@@ -44,7 +44,7 @@
     "color":"Black",
     "article":"00-04",
     "price":"60000",
-    "url":"https://res.cloudinary.com/dibklsolc/image/upload/v1701337566/Cars/pajero_vsdiau.jpg",
+    "url":"https://res.cloudinary.com/dibklsolc/image/upload/v1704363620/Cars/pajero_jtym84.jpg",
     "cart":{
       "count":0,
       "inCart":false
@@ -56,7 +56,7 @@
     "name":"Nissan Patrol",
     "color":"Black",
     "article":"00-05","price":"70000",
-    "url":"https://res.cloudinary.com/dibklsolc/image/upload/v1701337566/Cars/patrol.jpg",
+    "url":"https://res.cloudinary.com/dibklsolc/image/upload/v1704363621/Cars/patrol_iyx42a.jpg",
     "cart":{
       "count":0,
       "inCart":false
@@ -69,7 +69,7 @@
     "color":"Black",
     "article":"00-06",
     "price":"100000",
-    "url":"https://res.cloudinary.com/dibklsolc/image/upload/v1701337565/Cars/Lincoln_Navigator.avif",
+    "url":"https://res.cloudinary.com/dibklsolc/image/upload/v1704363621/Cars/Lincoln_qmrmqk.jpg",
     "cart":{
       "count":0,
       "inCart":false
@@ -82,7 +82,7 @@
     "color":"Dark Blue",
     "article":"00-07",
     "price":"110000",
-    "url":"https://res.cloudinary.com/dibklsolc/image/upload/v1701337566/Cars/escalade.jpg",
+    "url":"https://res.cloudinary.com/dibklsolc/image/upload/v1704363620/Cars/escalade_rrrenm.jpg",
     "cart":{
       "count":0,
     "inCart":false
@@ -95,7 +95,7 @@
     "color":"Grey",
     "article":"00-08",
     "price":"50000",
-    "url":"https://res.cloudinary.com/dibklsolc/image/upload/v1702465377/Cars/Toyota-Hilux-Rogue_i1pclb.webp",
+    "url":"https://res.cloudinary.com/dibklsolc/image/upload/v1704363620/Cars/Toyota-Hilux-Rogue_ab0lwj.jpg",
     "cart":{
       "count":0,
       "inCart":false
@@ -108,7 +108,7 @@
     "color":"Black",
     "article":"00-09",
     "price":"65000",
-    "url":"https://res.cloudinary.com/dibklsolc/image/upload/v1701337565/Cars/land-rover-defender.jpg",
+    "url":"https://res.cloudinary.com/dibklsolc/image/upload/v1704363620/Cars/land-rover-defender_emowyc.jpg",
     "cart":{
       "count":0,
       "inCart":false
@@ -121,7 +121,7 @@
     "name":"Mersedes G-Class",
     "article":"00-10",
     "price":"125000",
-    "url":"https://res.cloudinary.com/dibklsolc/image/upload/v1701337569/Cars/gelendvagen.png",
+    "url":"https://res.cloudinary.com/dibklsolc/image/upload/v1704363621/Cars/gelendvagen-mercedes-benz-g-wagen_2_sinljk.jpg",
     "cart":{
       "count":0,
       "inCart":false
@@ -134,7 +134,7 @@
     "color":"Dark Brown",
     "article":"00-11",
     "price":"63000",
-    "url":"https://res.cloudinary.com/dibklsolc/image/upload/v1701337566/Cars/yukon_vcmiwg.webp",
+    "url":"https://res.cloudinary.com/dibklsolc/image/upload/v1704363621/Cars/yukon_zihf44.jpg",
     "cart":{
       "count":0,
       "inCart":false
@@ -147,7 +147,7 @@
     "color":"Black",
     "article":"00-12",
     "price":"95000",
-    "url":"https://res.cloudinary.com/dibklsolc/image/upload/v1701337565/Cars/suburban_c6tk5p.webp",
+    "url":"https://res.cloudinary.com/dibklsolc/image/upload/v1704363620/Cars/suburban_jt6uov.jpg",
     "cart":{
       "count":0,
       "inCart":false

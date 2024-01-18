@@ -2,7 +2,7 @@ import React from 'react';
 import styles from './CarouselMainSection.module.scss';
 import { Carousel } from 'react-responsive-carousel';
 import 'react-responsive-carousel/lib/styles/carousel.min.css';
-import img1 from './image/Cadillac.jpeg';
+import img1 from './image/Cadillac.jpg';
 import img2 from './image/avtomobil_vnedorozhnik_igrushka_200172_1920x1080.jpg';
 import img3 from './image/land_rover_defender.jpg';
 import img4 from './image/hummer_h2.jpg';
@@ -14,7 +14,7 @@ function CarouselMainSection() {
             <h1 className={styles.title}>Welcome to our site!</h1>
             <Carousel showThumbs={false} autoPlay infiniteLoop showIndicators={false}>
                 <div>
-                    <img src={img1} alt="img-avto" />
+                    <img src={img1} className={styles.img} alt="img-avto" />
                     <p className={classNames(styles.text, 'legend')}>
                         Do you want an executive SUV?
                     </p>

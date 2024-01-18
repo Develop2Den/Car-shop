@@ -11,6 +11,7 @@ import EmptyList from '../pages/Sections/EmptyListSection';
 import GalleryPage from '../pages/GalleryPages';
 import CheckoutPage from '../pages/CheckoutPage';
 import DetailsPage from '../pages/DetailsPage';
+import CustomerServicePage from '../pages/CustomerServicePage';
 
 export const router = createBrowserRouter([
     {
@@ -53,6 +54,10 @@ export const router = createBrowserRouter([
             {
                 path: 'about',
                 element: <AboutPage />,
+            },
+            {
+                path: 'service',
+                element: <CustomerServicePage />,
             },
             {
                 path: 'success',

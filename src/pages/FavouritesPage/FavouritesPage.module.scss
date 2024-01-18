@@ -3,6 +3,8 @@
 
 .main {
     @include content-container;
+
+    text-align: center;
 }
 
 .img {
@@ -38,7 +40,6 @@
     margin: 0 auto;
     width: max-content;
     font-size: 2rem;
-    height: 46.5vh;
 }
 
 .list {
@@ -79,9 +80,40 @@
     background-color: antiquewhite;
 }
 
+.text {
+    @include arbutus-font-semibold;
+    @include sum-size;
+
+    margin-bottom: 19.5rem;
+}
+
+.textSpan {
+    color: red;
+}
+
 .loader {
     justify-content: center;
     align-items: center;
     height: 70vh;
     opacity: 0.7;
+}
+
+@media only screen and (max-width: $bp-medium) {
+    .list {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .img {
+        height: 25vh;
+    }
+}
+
+@media only screen and (max-width: $bp-small) {
+    .list {
+        grid-template-columns: repeat(1, 1fr);
+    }
+
+    .img {
+        height: 30vh;
+    }
 }

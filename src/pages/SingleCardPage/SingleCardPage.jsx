@@ -6,6 +6,7 @@ import { useDispatch, useSelector } from 'react-redux';
 import { addProducts } from '../../store/productsSlice/productsSlice';
 import Modal from '../../components/Modal';
 import { showModal } from '../../store/modalSlice/modalSlice';
+import { Link } from 'react-router-dom';
 
 const SingleCardPage = ({ product }) => {
     const { name, price, url, article, color, id, isFavorite } = product;
@@ -71,8 +72,9 @@ const SingleCardPage = ({ product }) => {
                         handleClick={favouritesClicked ? removeFromFavourites : addToFavourites}
                         text={<Icon type={isFavorite ? 'bagFavIconFill' : 'bagFavIcon'} />}
                     />
-                    <Button text="More details" className={styles.btn} />
-
+                    <Link target="_blank" to="https://google.com">
+                        <Button text="More details" className={styles.btn} />
+                    </Link>
                     <Button text="Add to Basket" className={styles.btn} handleClick={addToCart} />
                 </div>
             </section>

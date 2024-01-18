@@ -8,7 +8,6 @@ import Button from '../../components/Button';
 import Icon from '../../components/Icon';
 import { showModal } from '../../store/modalSlice/modalSlice';
 import { addToCart, removeFromCart } from '../../store/productsSlice/productsSlice';
-// import EmptyList from "../Sections/EmptyListSection";
 
 function CartPage() {
     const products = useSelector((state) => state.products.data);
@@ -43,6 +42,14 @@ function CartPage() {
         setCartStorage(cartUpdate);
     }
 
+    function totalPrice() {
+        let count = 0;
+        cartStorage.forEach((elem) => {
+            count += elem.price * elem.cart.count;
+        });
+        return count;
+    }
+
     if (isLoaded) {
         return (
             <main>
@@ -72,14 +79,16 @@ function CartPage() {
                             {cartStorage.map(({ id, url, name, price, cart }) => {
                                 return (
                                     <li className={styles.listItem} key={id}>
-                                        <Link to={`/gallery/${id}`} target="_top">
-                                            <img
-                                                className={styles.img}
-                                                src={url}
-                                                alt="new-img"
-                                                title={name}
-                                            />
-                                        </Link>
+                                        <div className={styles.imgContainer}>
+                                            <Link to={`/gallery/${id}`} target="_top">
+                                                <img
+                                                    className={styles.img}
+                                                    src={url}
+                                                    alt="new-img"
+                                                    title={name}
+                                                />
+                                            </Link>
+                                        </div>
                                         <div className={styles.inform}>
                                             <p className={styles.title}>{name}</p>
                                             <p className={styles.price}>{price}$</p>
@@ -100,7 +109,6 @@ function CartPage() {
                                                 <Icon type="plus" />
                                             </div>
                                         </div>
-
                                         <Button
                                             text={<Icon type="delete" />}
                                             className={styles.btn}
@@ -110,12 +118,26 @@ function CartPage() {
                                 );
                             })}
                         </ul>
-                        <Link to={'/checkout'}>
-                            <Button text="Checkout" className={styles.btnCheck} />
-                        </Link>
+                        <div className={styles.inform}>
+                            <span className={styles.totalPrice}>
+                                {' '}
+                                Total: <span className={styles.sum}>{totalPrice()}</span> $
+                            </span>
+                            <Link to={'/checkout'}>
+                                <Button text="Checkout" className={styles.btnCheck} />
+                            </Link>
+                        </div>
                     </>
                 ) : (
-                    <p className={styles.empty}>Add some products to Basket</p>
+                    <>
+                        <p className={styles.empty}>Add some products to Basket</p>
+                        <Link to={`/gallery`} target="_top">
+                            <p className={styles.text}>
+                                <span className={styles.textSpan}>&#10094;&#10094;&#10094;</span>{' '}
+                                Return to gallery
+                            </p>
+                        </Link>
+                    </>
                 )}
             </div>
         </main>

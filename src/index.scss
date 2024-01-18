@@ -1,7 +1,7 @@
-@import url('./styles/normalize');
-@import url('./styles/variables');
-@import url('./styles/mixins');
-@import url('./styles/typography');
+@import './styles/normalize';
+@import './styles/variables';
+@import './styles/mixins';
+@import './styles/typography';
 
 body {
   @include arbutus-font-normal ;

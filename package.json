@@ -29,8 +29,6 @@
     "build": "react-scripts build",
     "lint-staged": "lint-staged",
     "lint": "npx stylelint \"**/*.scss\" --fix && npx stylelint \"**/*.scss\"",
-    "prettier": "prettier --check .",
-    "prettier:fix": "prettier --write .",
     "eject": "react-scripts eject",
     "prepare": "husky install"
   },

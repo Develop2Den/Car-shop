@@ -12,52 +12,57 @@ import CollectionsPage from "../pages/CollectionsPages";
 import SingleCardPage from "../pages/SingleCardPage";
 import GalleryPage from "../pages/GalleryPages";
 
-export const router = createBrowserRouter([
-    {
-        path: '/',
-        element: <AppLayout />,
-        errorElement: <ErrorPage />,
-        children: [
-            {
-                index: true,
-                element: <Navigate to="shop" replace />,
-            },
-            {
-                path: 'shop',
-                element: <MainPage />,
-            },
-            {
-                path: "gallery",
-                element: <GalleryPage />,
-            },
-            {
-                path: 'collections',
-                element: <CollectionsPage />,
-            },
-            {
-                path: 'collections/:id',
-                element: <SingleCardPage />,
-            },
-            {
-                path: 'contact',
-                element: <ContactsPage />,
-            },
-            {
-                path: 'about',
-                element: <AboutPage />,
-            },
-            {
-                path: 'success',
-                element: <EmptyList />,
-            },
-            {
-                path: 'privacy-policy',
-                element: <PrivacyPage />,
-            },
-            {
-                path: 'terms-and-conditions',
-                element: <TermsPage />,
-            }
-        ],
-    },
-]);
+export const router = createBrowserRouter(
+  [
+      {
+          path: '/',
+          element: <AppLayout />,
+          errorElement: <ErrorPage />,
+          children: [
+              {
+                  index: true,
+                  element: <MainPage />,
+              },
+              {
+                  path: 'shop',
+                  element: <MainPage />,
+              },
+              {
+                  path: 'gallery',
+                  element: <GalleryPage />,
+              },
+              {
+                  path: 'collections',
+                  element: <CollectionsPage />,
+              },
+              {
+                  path: 'collections/:id',
+                  element: <SingleCardPage />,
+              },
+              {
+                  path: 'contact',
+                  element: <ContactsPage />,
+              },
+              {
+                  path: 'about',
+                  element: <AboutPage />,
+              },
+              {
+                  path: 'success',
+                  element: <EmptyList />,
+              },
+              {
+                  path: 'privacy-policy',
+                  element: <PrivacyPage />,
+              },
+              {
+                  path: 'terms-and-conditions',
+                  element: <TermsPage />,
+              }
+          ],
+      }
+  ],
+  {
+      basename: "/Car-shop",
+  }
+);

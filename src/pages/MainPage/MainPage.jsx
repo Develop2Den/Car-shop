@@ -1,12 +1,10 @@
 import React from 'react';
-import CarouselMainSection from '../Sections/CarouselMainSection';
+import HeroShowroom from '../../components/HeroShowroom';
 
 function MainPage() {
-    return (
-        <main>
-            <CarouselMainSection />
-        </main>
-    );
+
+    return <HeroShowroom />;
+
 }
 
 export default MainPage;

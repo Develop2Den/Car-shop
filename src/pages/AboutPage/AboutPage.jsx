@@ -3,90 +3,86 @@ import styles from './AboutPage.module.scss';
 
 function AboutPage() {
     return (
-        <div className={styles.container}>
-            <h1 className={styles.title}>About Us</h1>
-            <p className={styles.text}>
-                We welcome you to your favorite online store&nbsp;-&nbsp;
-                <span className={styles.textTitle}>Royal SUV</span>! The products that we offer you
-                are designed to bring warmth, comfort and coziness to your home.
-            </p>
-            <h2 className={styles.subTitle}>Who are we?</h2>
-            <p className={styles.text}>
-                A team that is willing and ready to answer all your, even the most tricky and
-                uncomfortable questions regarding the products you are interested in. You don`t even
-                have to buy bed linen, a blanket or a pillow from us. Call to talk, ask questions.
-                We are happy to hear from everyone. And there you will understand that you have made
-                the right choice and become our constant friend and beloved client.
-            </p>
-            <h2 className={styles.subTitle}>What do we offer you?</h2>
-            <p className={styles.text}>
-                At first glance, the answer is simple - buy household goods, bed linen, a blanket or
-                pillow. But this is only at first glance. The main thing that we offer you is
-                friendship and honest partnerships. We are always ready to advise and offer you
-                exactly the product that you need. We will select for our beloved customers only
-                what we would buy for ourselves. After all, we are your favorite online store `Royal
-                SUV`.
-            </p>
-            <h2 className={styles.subTitles}>Our advantages:</h2>
-            <ul className={styles.list}>
-                <li className={styles.li}>
-                    <h3 className={styles.italicTitle}>
-                        Careful selection of products that we offer you:
-                    </h3>
-                    <p className={styles.text}>
-                        Before starting our work, we carefully and thoroughly studied the demand and
-                        wishes of consumers, because everyone wants to purchase a high-quality and
-                        beautiful product at a reasonable price. The main rule of our work is the
-                        replenishment and expansion of the range of goods, based on the analysis of
-                        customer demand.
-                    </p>
-                </li>
-                <li className={styles.li}>
-                    <h3 className={styles.italicTitle}>
-                        Serious selection of suppliers and manufacturers:
-                    </h3>
-                    <p className={styles.text}>
-                        Before starting our work, we carefully and thoroughly studied the demand and
-                        wishes of consumers, because everyone wants to purchase a high-quality and
-                        beautiful product at a reasonable price. The main rule of our work is the
-                        replenishment and expansion of the range of goods, based on the analysis of
-                        customer demand.
-                    </p>
-                </li>
-                <li className={styles.li}>
-                    <h3 className={styles.italicTitle}>Providing quality services:</h3>
-                    <p className={styles.text}>
-                        Before starting our work, we carefully and thoroughly studied the demand and
-                        wishes of consumers, because everyone wants to purchase a high-quality and
-                        beautiful product at a reasonable price. The main rule of our work is the
-                        replenishment and expansion of the range of goods, based on the analysis of
-                        customer demand.
-                    </p>
-                </li>
-                <li className={styles.li}>
-                    <h3 className={styles.italicTitle}>A wide range of presented goods:</h3>
-                    <p className={styles.text}>
-                        Before starting our work, we carefully and thoroughly studied the demand and
-                        wishes of consumers, because everyone wants to purchase a high-quality and
-                        beautiful product at a reasonable price. The main rule of our work is the
-                        replenishment and expansion of the range of goods, based on the analysis of
-                        customer demand.
-                    </p>
-                </li>
-                <li className={styles.li}>
-                    <h3 className={styles.italicTitle}>
-                        Prompt delivery and convenient form of payment:
-                    </h3>
-                    <p className={styles.text}>
-                        Before starting our work, we carefully and thoroughly studied the demand and
-                        wishes of consumers, because everyone wants to purchase a high-quality and
-                        beautiful product at a reasonable price. The main rule of our work is the
-                        replenishment and expansion of the range of goods, based on the analysis of
-                        customer demand.
-                    </p>
-                </li>
-            </ul>
-        </div>
+      <section className={styles.about}>
+
+          <div className={styles.container}>
+
+        <span className={styles.eyebrow}>
+          ROYAL SUV
+        </span>
+
+              <h1 className={styles.title}>
+                  Crafted for Those
+                  <br />
+                  Who Expect More
+              </h1>
+
+              <div className={styles.line}></div>
+
+              <p className={styles.lead}>
+                  Royal SUV is an independent luxury showroom created for people who
+                  appreciate exceptional automobiles, timeless elegance and
+                  uncompromising quality. Every vehicle presented in our collection is
+                  selected not only for its engineering excellence, but also for the
+                  emotions it inspires.
+              </p>
+
+              <section className={styles.block}>
+
+                  <h2>Our Philosophy</h2>
+
+                  <p>
+                      Luxury is never about excess.
+                      It is about precision, confidence and attention to every detail.
+                      We believe that an exceptional automobile should reflect the
+                      personality of its owner while delivering an experience beyond
+                      ordinary transportation.
+                  </p>
+
+              </section>
+
+              <section className={styles.block}>
+
+                  <h2>Curated Collection</h2>
+
+                  <p>
+                      Our showroom brings together some of the world's most remarkable
+                      luxury SUVs. Each model is chosen for its craftsmanship,
+                      sophisticated design and technological innovation, creating a
+                      collection worthy of the Royal SUV name.
+                  </p>
+
+              </section>
+
+              <section className={styles.block}>
+
+                  <h2>Beyond the Drive</h2>
+
+                  <p>
+                      We believe that owning a luxury vehicle is more than making a
+                      purchase. It is becoming part of a lifestyle where elegance,
+                      performance and prestige coexist. Every interaction with Royal SUV
+                      is designed to reflect those values.
+                  </p>
+
+              </section>
+
+              <blockquote className={styles.quote}>
+
+                  <p>
+                      "Luxury is not measured by what you own.
+                      It is defined by what you choose."
+                  </p>
+
+                  <span>
+            Exceptional by Choice
+          </span>
+
+              </blockquote>
+
+          </div>
+
+      </section>
     );
 }
 

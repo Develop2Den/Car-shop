@@ -1,85 +1,134 @@
-import React, { useState } from 'react';
-import styles from './SingleCardPage.module.scss';
-import Button from '../../components/Button';
-import Icon from '../../components/Icon';
-import { useDispatch, useSelector } from 'react-redux';
-import { addProducts } from '../../store/productsSlice/productsSlice';
-import Modal from '../../components/Modal';
-import { showModal } from '../../store/modalSlice/modalSlice';
-import { Link } from 'react-router-dom';
+import { Link, useParams } from "react-router-dom";
+import styles from "./SingleCardPage.module.scss";
 
-const SingleCardPage = ({ product }) => {
-    const { name, price, url, article, color, id, isFavorite } = product;
-    const products = useSelector((state) => state.products.data);
-    const modal = useSelector((state) => state.modal);
-    const dispatch = useDispatch();
-    const [favouritesClicked, setFavouritesClicked] = useState(false);
+import { cars } from "../../data/cars";
 
-    const toggleFavorites = () => {
-        const updatedProducts = products.map((elem) => {
-            if (elem.id === id) {
-                return { ...elem, isFavorite: !elem.isFavorite };
-            }
-            return elem;
-        });
+function formatLabel(label) {
+  switch (label) {
+    case "topSpeed":
+      return "Top Speed";
+    case "acceleration":
+      return "Acceleration";
+    default:
+      return label
+        .replace(/([A-Z])/g, " $1")
+        .replace(/^./, (char) => char.toUpperCase());
+  }
+}
 
-        setFavouritesClicked(!favouritesClicked);
-        dispatch(addProducts(updatedProducts));
-    };
+function SingleCardPage() {
 
-    const addToFavourites = async () => {
-        toggleFavorites();
-    };
+  const { id } = useParams();
 
-    const removeFromFavourites = () => {
-        toggleFavorites();
-    };
+  const car = cars.find(
+    (item) => item.id === Number(id)
+  );
 
-    const addToCart = () => {
-        dispatch(showModal(id));
-    };
-
+  if (!car) {
     return (
-        <>
-            {modal && <Modal textModal="Move this item to cart?" id={modal} />}
-            <section className={styles.card}>
-                <div className={styles.imageBox}>
-                    <img src={url} alt="avto-foto" className={styles.image} title={name} />
-                </div>
-                <div className={styles.infoBox}>
-                    <div>
-                        <h2 className={styles.title}>
-                            <span className={styles.infoName}>Model: </span>
-                            {name}
-                        </h2>
-                        <span className={styles.priceInfo}>
-                            <span className={styles.infoName}>Price: </span>
-                            {price} $
-                        </span>
-                        <p className={styles.colorInfo}>
-                            <span className={styles.infoName}>Color: </span>
-                            {color}
-                        </p>
-                    </div>
-                    <p className={styles.artInfo}>
-                        <span className={styles.infoName}>article: </span>
-                        {article}
-                    </p>
-                </div>
-                <div className={styles.btnsBlock}>
-                    <Button
-                        className={styles.btnHeart}
-                        handleClick={favouritesClicked ? removeFromFavourites : addToFavourites}
-                        text={<Icon type={isFavorite ? 'bagFavIconFill' : 'bagFavIcon'} />}
-                    />
-                    <Link className={styles.btn} target="_blank" to="https://google.com">
-                        <Button text="More details" className={styles.btnColorText}/>
-                    </Link>
-                    <Button text="Add to Basket" className={styles.btn} handleClick={addToCart} />
-                </div>
-            </section>
-        </>
+      <section className={styles.page}>
+        <div className={styles.container}>
+          <h2>Vehicle not found.</h2>
+        </div>
+      </section>
     );
-};
+  }
+
+  const {
+          brand,
+          model,
+          edition,
+          image,
+          description,
+          specifications,
+        } = car;
+
+  return (
+    <section className={styles.page}>
+
+      <div className={styles.container}>
+
+        <Link
+          to="/collections"
+          className={styles.backLink}
+        >
+          ← Back to Collection
+        </Link>
+
+        <span className={styles.eyebrow}>
+          {brand.toUpperCase()}
+        </span>
+
+        <h1 className={styles.title}>
+          {model}
+        </h1>
+
+        <p className={styles.edition}>
+          {edition}
+        </p>
+
+        <div className={styles.divider}></div>
+
+        <div className={styles.imageWrapper}>
+
+          <img
+            src={image}
+            alt={`${brand} ${model}`}
+            className={styles.image}
+          />
+
+        </div>
+
+        <section className={styles.overviewSection}>
+
+          <h2 className={styles.sectionTitle}>
+            Overview
+          </h2>
+
+          <p className={styles.description}>
+            {description}
+          </p>
+
+        </section>
+
+        <section className={styles.specificationsSection}>
+
+          <h2 className={styles.sectionTitle}>
+            Specifications
+          </h2>
+
+          <div className={styles.specGrid}>
+
+            {Object.entries(specifications).map(([label, value]) => (
+
+              <div
+                key={label}
+                className={styles.specCard}
+              >
+
+                <span className={styles.specLabel}>
+                  {formatLabel(label)}
+                </span>
+
+                <span className={styles.specValue}>
+                    {label === "acceleration"
+                      ? `0–100 km/h in ${value}`
+                       : value}
+                </span>
+
+              </div>
+
+            ))}
+
+          </div>
+
+        </section>
+
+      </div>
+
+    </section>
+  );
+}
 
 export default SingleCardPage;
+

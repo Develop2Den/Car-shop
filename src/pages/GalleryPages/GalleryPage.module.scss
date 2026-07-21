@@ -1,0 +1,178 @@
+@import "../../styles/variables";
+@import "../../styles/mixins";
+
+.page {
+  padding: 4rem 0 6rem;
+}
+
+.container {
+  @include content-container;
+
+  max-width: 1280px;
+}
+
+.title {
+  margin: 0;
+
+  color: $primary-text-color;
+
+  font-family: $font-heading;
+  font-size: clamp(3rem, 6vw, 4.6rem);
+
+  text-align: center;
+}
+
+.subtitle {
+  max-width: 720px;
+
+  margin: 1.5rem auto 0;
+
+  color: $secondary-text-color;
+
+  font-family: $font-body;
+  font-size: 1.1rem;
+
+  line-height: 1.9;
+  text-align: center;
+}
+
+.divider {
+  width: 140px;
+  height: 1px;
+
+  margin: 2.5rem auto 4rem;
+
+  background: $accent-color;
+
+  opacity: .55;
+}
+
+.gallery {
+  display: grid;
+
+  grid-template-columns: repeat(3, 1fr);
+  grid-auto-rows: 220px;
+
+  gap: 1.8rem;
+}
+
+.card {
+  position: relative;
+
+  overflow: hidden;
+
+  border-radius: 18px;
+
+  border: 1px solid rgba(201, 164, 92, .18);
+
+  background: linear-gradient(
+          180deg,
+          #1d1d1d 0%,
+          #131313 100%
+  );
+
+  transition:
+          transform .35s ease,
+          border-color .35s ease,
+          box-shadow .35s ease;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+
+  border-color: rgba(201,164,92,.5);
+
+  box-shadow:
+          0 20px 45px rgba(0,0,0,.45),
+          0 0 24px rgba(201,164,92,.12);
+}
+
+.large {
+  grid-row: span 2;
+}
+
+.placeholder {
+  display: flex;
+  flex-direction: column;
+
+  align-items: center;
+  justify-content: center;
+
+  width: 100%;
+  height: 100%;
+
+  background:
+          radial-gradient(
+                  circle at center,
+                  rgba(201,164,92,.06),
+                  transparent 70%
+          );
+}
+
+.placeholderTitle {
+  color: $accent-color;
+
+  font-family: $font-heading;
+  font-size: 2rem;
+
+  letter-spacing: .08em;
+}
+
+.placeholderText {
+  margin-top: .8rem;
+
+  color: $secondary-text-color;
+
+  font-family: $font-body;
+  font-size: .95rem;
+
+  letter-spacing: .22em;
+  text-transform: uppercase;
+
+  opacity: .7;
+}
+
+.image {
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+
+  transition:
+          transform .45s ease,
+          filter .45s ease;
+}
+
+.card:hover .image {
+  transform: scale(1.05);
+  filter: brightness(1.05);
+}
+
+@media only screen and (max-width: $bp-medium) {
+
+  .gallery {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+}
+
+@media only screen and (max-width: $bp-small) {
+
+  .page {
+    padding: 3rem 0 4rem;
+  }
+
+  .gallery {
+    grid-template-columns: 1fr;
+    grid-auto-rows: 240px;
+  }
+
+  .large {
+    grid-row: span 1;
+  }
+
+  .placeholderTitle {
+    font-size: 1.7rem;
+  }
+
+}

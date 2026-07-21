@@ -1,0 +1,29 @@
+@import '../../styles/variables';
+
+.logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 3rem;
+  height: 3rem;
+
+  flex-shrink: 0;
+}
+
+.logoSvg {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.crown {
+  fill: $accent-color;
+}
+
+.shield {
+  fill: none;
+
+  stroke: $accent-color;
+  stroke-width: .6;
+}

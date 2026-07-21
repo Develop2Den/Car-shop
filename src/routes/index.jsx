@@ -1,17 +1,16 @@
 import React from 'react';
 import { createBrowserRouter, Navigate } from 'react-router-dom';
+import PrivacyPage   from "../pages/PrivacyPage";
+import TermsPage from "../pages/TermsAndConditions";
 import AppLayout from './AppLayout';
 import ErrorPage from '../pages/ErrorPage/ErrorPage';
 import MainPage from '../pages/MainPage';
-import CartPage from '../pages/CartPage';
-import FavouritesPage from '../pages/FavouritesPage';
 import ContactsPage from '../pages/ContactsPage';
 import AboutPage from '../pages/AboutPage';
 import EmptyList from '../pages/Sections/EmptyListSection';
-import GalleryPage from '../pages/GalleryPages';
-import CheckoutPage from '../pages/CheckoutPage';
-import DetailsPage from '../pages/DetailsPage';
-import CustomerServicePage from '../pages/CustomerServicePage';
+import CollectionsPage from "../pages/CollectionsPages";
+import SingleCardPage from "../pages/SingleCardPage";
+import GalleryPage from "../pages/GalleryPages";
 
 export const router = createBrowserRouter([
     {
@@ -28,24 +27,16 @@ export const router = createBrowserRouter([
                 element: <MainPage />,
             },
             {
-                path: 'gallery',
+                path: "gallery",
                 element: <GalleryPage />,
             },
             {
-                path: 'gallery/:id',
-                element: <DetailsPage />,
+                path: 'collections',
+                element: <CollectionsPage />,
             },
             {
-                path: 'checkout',
-                element: <CheckoutPage />,
-            },
-            {
-                path: 'cart',
-                element: <CartPage />,
-            },
-            {
-                path: 'favorites',
-                element: <FavouritesPage />,
+                path: 'collections/:id',
+                element: <SingleCardPage />,
             },
             {
                 path: 'contact',
@@ -56,13 +47,17 @@ export const router = createBrowserRouter([
                 element: <AboutPage />,
             },
             {
-                path: 'service',
-                element: <CustomerServicePage />,
-            },
-            {
                 path: 'success',
                 element: <EmptyList />,
             },
+            {
+                path: 'privacy-policy',
+                element: <PrivacyPage />,
+            },
+            {
+                path: 'terms-and-conditions',
+                element: <TermsPage />,
+            }
         ],
     },
 ]);

@@ -1,65 +1,49 @@
-import React, { useEffect, useState } from 'react';
-import styles from './Gallery.module.scss';
-import { Link } from 'react-router-dom';
-import axios from 'axios';
-import { Oval } from 'react-loader-spinner';
-import { useDispatch, useSelector } from 'react-redux';
-import { addProducts } from '../../store/productsSlice/productsSlice';
+import styles from "./GalleryPage.module.scss";
+import { gallery } from "../../data/gallery";
 
-const GalleryPage = () => {
-    const products = useSelector((state) => state.products.data);
-    const dispatch = useDispatch();
-    const [isLoad, setIsLoad] = useState(false);
+function GalleryPage() {
+  return (
+    <section className={styles.page}>
+      <div className={styles.container}>
 
-    useEffect(() => {
-        if (products.length === 0) {
-            axios.get('product.json').then(({ data }) => dispatch(addProducts(data)));
-        }
-        setIsLoad(true);
-    }, [dispatch, products]);
+        <h1 className={styles.title}>
+          Gallery
+        </h1>
 
-    if (!isLoad) {
-        return (
-            <div className={styles.load}>
-                d
-                <Oval
-                    height={130}
-                    width={130}
-                    color="#373F41"
-                    wrapperStyle={{}}
-                    wrapperClass={styles.loader}
-                    visible={true}
-                    ariaLabel="oval-loading"
-                    secondaryColor="#4fa94d"
-                    strokeWidth={2}
-                    strokeWidthSecondary={2}
-                />
+        <p className={styles.subtitle}>
+          A curated collection of extraordinary luxury,
+          timeless craftsmanship and automotive excellence.
+        </p>
+
+        <div className={styles.divider}></div>
+
+        <div className={styles.gallery}>
+
+          {gallery.map((item) => (
+
+            <div
+              key={item.id}
+              className={`
+                ${styles.card}
+                ${item.large ? styles.large : ""}
+              `}
+            >
+
+              <img
+                src={item.image}
+                alt={`Luxury Gallery ${item.id}`}
+                className={styles.image}
+              />
+
             </div>
-        );
-    }
 
-    return (
-        <section className={styles.gallery}>
-            <h2 className={styles.bigTitle}>Today we have for sale: </h2>
-            <ul className={styles.list}>
-                {products.map(({ id, url, name }) => {
-                    return (
-                        <li className={styles.listItem} key={id}>
-                            <Link to={`/gallery/${id}`} target="_top">
-                                <div className={styles.overlay}>
-                                    <p className={styles.overlayText}>More information</p>
-                                </div>
-                                <img className={styles.img} src={url} alt="img-car" />
-                                <div className={styles.inform}>
-                                    <p className={styles.title}>{name}</p>
-                                </div>
-                            </Link>
-                        </li>
-                    );
-                })}
-            </ul>
-        </section>
-    );
-};
+          ))}
+
+        </div>
+
+      </div>
+    </section>
+  );
+}
 
 export default GalleryPage;

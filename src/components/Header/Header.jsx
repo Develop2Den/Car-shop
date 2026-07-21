@@ -1,131 +1,87 @@
-import React, { useState, useEffect } from 'react';
+import React from 'react';
 import styles from './Header.module.scss';
-import logo from '../../image/Logo.png';
-import Icon from '../Icon';
-import classNames from 'classnames';
-import { Link, NavLink } from 'react-router-dom';
-import { useSelector } from 'react-redux';
+import Logo from '../Logo/Logo';
+import { NavLink } from "react-router-dom";
+
+
+
 
 function Header() {
-    const products = useSelector((state) => state.products.data);
-    const [burgerShow, setBurgerShow] = useState(false);
-    const favoritesLenght = products.filter((elem) => elem.isFavorite === true);
-    const cartTotalQuantity = products.reduce(
-        (total, elem) => total + (elem.cart.inCart ? elem.cart.count : 0),
-        0,
-    );
+  return (
+    <header className={styles.headerWrap}>
 
-    useEffect(() => {
-        const handleResize = () => {
-            if (window.innerWidth >= 652.8) {
-                setBurgerShow(false);
-            }
-        };
-        window.addEventListener('resize', handleResize);
-        return () => {
-            window.removeEventListener('resize', handleResize);
-        };
-    }, []);
+      <div className={styles.headerInner}>
 
-    return (
-        <>
-            <header className={styles.head}>
-                <div className={styles.header}>
-                    <div className={styles.headerTitle}>
-                        <Link to="shop">
-                            <h1 className={styles.title}>Royal SUV</h1>
-                            <img className={styles.logo} src={logo} alt="Logo" />
-                        </Link>
-                    </div>
-                    {burgerShow && (
-                        <ul className={styles.hamburgerNav}>
-                            <li className={styles.hamburgerList}>
-                                <Link className={styles.colorList} to="gallery">
-                                    Gallery
-                                </Link>
-                            </li>
-                            <li className={styles.hamburgerList}>
-                                <Link className={styles.colorList} to="about">
-                                    About Us
-                                </Link>
-                            </li>
-                            <li className={styles.hamburgerList}>
-                                <Link className={styles.colorList} to="contact">
-                                    Contacts
-                                </Link>
-                            </li>
-                            <li className={styles.hamburgerList}>
-                                {favoritesLenght.length !== 0 && (
-                                    <span className={styles.quantity}>
-                                        {favoritesLenght.length}
-                                    </span>
-                                )}
-                                <Link className={styles.colorList} to="favorites">
-                                    Favorites
-                                </Link>
-                            </li>
-                            <li className={styles.hamburgerList}>
-                                {cartTotalQuantity !== 0 && (
-                                    <span className={styles.quantity}>{cartTotalQuantity}</span>
-                                )}
-                                <Link className={styles.colorList} to="cart">
-                                    Cart
-                                </Link>
-                            </li>
-                        </ul>
-                    )}
-                    <input
-                        checked={burgerShow}
-                        onChange={() => setBurgerShow(!burgerShow)}
-                        className={styles.checkbox}
-                        type="checkbox"
-                    />
-                    <div className={styles.hamburgerLines}>
-                        <span className={classNames(styles.line, styles.line1)}></span>
-                        <span className={classNames(styles.line, styles.line2)}></span>
-                        <span className={classNames(styles.line, styles.line3)}></span>
-                    </div>
+        <NavLink
+          to="/"
+          className={styles.left}
+        >
+          <Logo className={styles.headerLogo} />
 
-                    <ul className={styles.headerNav}>
-                        <li>
-                            <Link className={styles.headerNavList} to="gallery">
-                                Gallery
-                            </Link>
-                        </li>
-                        <li>
-                            <NavLink className={styles.headerNavList} to="about">
-                                About Us
-                            </NavLink>
-                        </li>
-                        <li>
-                            <NavLink className={styles.headerNavList} to="contact">
-                                Contacts
-                            </NavLink>
-                        </li>
-                    </ul>
-                    <ul className={styles.headerIcon}>
-                        <li className={styles.headerIconLists}>
-                            {favoritesLenght.length !== 0 && (
-                                <div className={styles.quantity}>{favoritesLenght.length}</div>
-                            )}
-                            <Link to="favorites">
-                                <Icon type="favorites" />
-                            </Link>
-                        </li>
-                        <li className={styles.headerIconList}>
-                            {cartTotalQuantity !== 0 && (
-                                <div className={styles.quantity}>{cartTotalQuantity}</div>
-                            )}
-                            <Link to="cart">
-                                <Icon type="cart" />
-                            </Link>
-                        </li>
-                    </ul>
-                </div>
-            </header>
-            <hr className={styles.hr}></hr>
-        </>
-    );
+          <div className={styles.brand}>
+
+            <div className={styles.brandName}>
+              ROYAL SUV
+            </div>
+
+            <div className={styles.brandTag}>
+              Exceptional by Choice
+            </div>
+
+          </div>
+
+        </NavLink>
+
+        <nav
+          className={styles.navigation}
+          aria-label="Primary Navigation"
+        >
+
+          <ul className={styles.navList}>
+
+            <li>
+              <NavLink
+                to="/collections"
+                className={({ isActive }) => isActive ? styles.active : ""}
+              >
+                Collection
+              </NavLink>
+            </li>
+
+            <li>
+              <NavLink
+                to="/gallery"
+                className={({ isActive }) => isActive ? styles.active : ""}>
+                Gallery
+              </NavLink>
+            </li>
+
+            <li>
+              <NavLink
+                to="/about"
+                className={({ isActive }) => isActive ? styles.active : ""}>
+                About
+              </NavLink>
+            </li>
+
+            <li>
+              <NavLink
+                to="/contact"
+                className={({ isActive }) => isActive ? styles.active : ""}>
+                Contact
+              </NavLink>
+            </li>
+
+          </ul>
+
+        </nav>
+
+      </div>
+
+      <div className={styles.divider}></div>
+
+    </header>
+  );
 }
 
 export default Header;

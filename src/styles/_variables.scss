@@ -16,3 +16,21 @@ $border-grey: 1px solid $light-grey;
 $bp-small: 31.25em; // 500px
 $bp-medium: 50em; // 800px
 $bp-large: 68.75em; // 1100px
+
+// Global design foundation variables (added for redesign preparation)
+$background-color: #111111;
+$surface-color: #1B1B1B;
+$primary-text-color: #F3F1EC;
+$secondary-text-color: #B5B5B5;
+$accent-color: #B08D57;
+$border-color: rgba(255,255,255,.08);
+
+// Typography variables
+$font-heading: "Cormorant Garamond", serif;
+$font-body: "Manrope", sans-serif;
+
+$font-weight-light: 300;
+$font-weight-regular: 400;
+$font-weight-medium: 500;
+$font-weight-bold: 700;
+

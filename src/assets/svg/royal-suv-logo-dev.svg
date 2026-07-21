@@ -1,0 +1,193 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<svg
+        xmlns="http://www.w3.org/2000/svg"
+        viewBox="0 0 256 320"
+>
+
+    <defs>
+
+        <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#F3D28D"/>
+            <stop offset="35%" stop-color="#D7B067"/>
+            <stop offset="70%" stop-color="#B98B42"/>
+            <stop offset="100%" stop-color="#F3D28D"/>
+        </linearGradient>
+
+        <pattern
+                id="grillePattern"
+                width="8"
+                height="8"
+                patternUnits="userSpaceOnUse">
+
+            <rect
+                    x="3.5"
+                    y="0"
+                    width="1.4"
+                    height="8"
+                    fill="#2A2A2A"
+                    opacity="0.45"/>
+
+        </pattern>
+
+    </defs>
+
+    <rect
+            width="256"
+            height="320"
+            fill="#111111"
+    />
+
+
+    <!-- OUTER SHIELD -->
+
+    <path
+            d="
+M42 84
+
+C60 84 80 81 96 72
+
+L108 54
+L118 66
+
+L128 34
+
+L138 66
+L148 54
+
+L160 72
+
+C176 81 196 84 214 84
+
+C210 118 208 152 205 190
+
+C202 246 176 281 128 306
+
+C80 281 54 246 51 190
+
+C48 152 46 118 42 84
+
+Z
+"
+            fill="#111111"
+            stroke="url(#gold)"
+            stroke-width="8"
+            stroke-linejoin="round"
+            stroke-linecap="round"
+    />
+
+    <!-- ===================== -->
+    <!-- Grille texture        -->
+    <!-- ===================== -->
+
+    <path
+
+            d="
+
+        M80 140
+
+        C94 140 106 137 117 130
+
+        C123 126 126 123 128 121
+
+        C130 123 133 126 139 130
+
+        C150 137 162 140 176 140
+
+        C173 164 171 190 169 212
+
+        C166 254 151 284 128 301
+
+        C105 284 90 254 87 212
+
+        C85 190 83 164 80 140
+
+        Z
+
+    "
+
+            fill="url(#grillePattern)"
+            opacity="0.55"/>
+
+    <!-- ===================== -->
+    <!-- Monogram RS (draft)   -->
+    <!-- ===================== -->
+
+    <!-- ===================== -->
+    <!-- Monogram R            -->
+    <!-- ===================== -->
+
+    <text
+            x="116"
+            y="155"
+
+            text-anchor="middle"
+            dominant-baseline="middle"
+
+            fill="url(#gold)"
+
+            font-family="Cinzel, 'Times New Roman', serif"
+            font-size="114"
+            font-weight="500">
+
+        R
+
+    </text>
+
+    <!-- ===================== -->
+    <!-- Monogram S            -->
+    <!-- ===================== -->
+
+    <text
+            x="140"
+            y="207"
+
+            text-anchor="middle"
+            dominant-baseline="middle"
+
+            fill="url(#gold)"
+
+            font-family="Cinzel, 'Times New Roman', serif"
+            font-size="106"
+            font-weight="500">
+
+        S
+
+    </text>
+
+    <!-- INNER SHIELD -->
+
+    <path
+            d="
+        M58 94
+
+        C74 94 92 90 106 80
+
+        C114 74 120 68 124 60
+
+        C126 53 127 48 128 44
+
+        C129 48 130 53 132 60
+
+        C136 68 142 74 150 80
+
+        C164 90 182 94 198 94
+
+        C195 122 193 154 190 186
+
+        C187 232 166 260 128 283
+
+        C90 260 69 232 66 186
+
+        C63 154 61 122 58 94
+
+        Z
+    "
+            fill="none"
+            stroke="#E5C179"
+            stroke-width="2"
+            stroke-linejoin="round"
+            stroke-linecap="round"
+    />
+
+</svg>

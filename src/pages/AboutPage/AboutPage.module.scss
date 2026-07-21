@@ -1,57 +1,134 @@
+@import '../../styles/variables';
 @import '../../styles/mixins';
+
+.about {
+  background:
+          radial-gradient(
+                  circle at top center,
+                  rgba(201,164,92,.08) 0%,
+                  transparent 45%
+          ),
+          $background-color;
+}
 
 .container {
   @include content-container;
+
+  padding: 6rem 0 7rem;
+}
+
+.eyebrow {
+  display: inline-block;
+
+  margin-bottom: 1rem;
+
+  color: $accent-color;
+
+  font-family: $font-body;
+  font-size: .95rem;
+  font-weight: 500;
+
+  letter-spacing: .45em;
+  text-transform: uppercase;
 }
 
 .title {
-  @include arbutus-font-normal;
+  margin: 0;
 
-  margin-top: 2rem;
-  margin-bottom: 3rem;
-  position: relative;
-  font-size: 3rem ;
+  font-family: $font-heading;
+  font-size: clamp(3.4rem, 6vw, 5rem);
+  font-weight: $font-weight-bold;
 
-  &::after {
-    content: '';
-    position: absolute;
-    width: 100%;
-    height: 0.1rem;
-    background: #373f41;
-    left: 0;
-    top: 3.5rem;
-  }
+  color: #F2ECE2;
+
+  line-height: 1.08;
+  letter-spacing: .03em;
 }
 
-.text {
-  margin-top: 1rem;
-  font-size: 16px;
-  line-height: 25px;
+.line {
+  width: 8rem;
+  height: 2px;
+
+  margin: 2rem 0 2.8rem;
+
+  background: linear-gradient(
+          90deg,
+          $accent-color,
+          transparent
+  );
 }
 
-.subTitle {
-  @include arbutus-font-semibold;
+.lead {
+  max-width: 780px;
 
-  margin-top: 1.5rem;
+  margin: 0;
+
+  color: #D4CEC4;
+
+  font-size: 1.18rem;
+  line-height: 2rem;
 }
 
-.li {
-  list-style-type: square !important;
+.block {
+  max-width: 820px;
+
+  margin-top: 5rem;
 }
 
-.subTitles {
-  @include arbutus-font-normal;
+.block h2 {
+  margin: 0 0 1.5rem;
 
-  margin-top: 1.5rem;
-  font-size: 2rem;
-  font-weight: bold;
+  font-family: $font-heading;
+  font-size: 1.8rem;
+
+  color: $accent-color;
+
+  letter-spacing: .16em;
+  text-transform: uppercase;
 }
 
-.italicTitle {
-  margin-top: 1rem;
-  font-style: italic;
+.block p {
+  margin: 0;
+
+  color: #D4CEC4;
+
+  font-size: 1.05rem;
+  line-height: 2rem;
 }
 
-.list {
-  margin-bottom: 3rem;
+.quote {
+  max-width: 900px;
+
+  margin: 7rem auto 0;
+
+  padding: 3.5rem 2rem;
+
+  border-top: 1px solid rgba(201, 164, 92, .45);
+  border-bottom: 1px solid rgba(201, 164, 92, .45);
+
+  text-align: center;
+}
+
+.quote p {
+  margin: 0;
+
+  font-family: $font-heading;
+  font-size: clamp(2rem, 4vw, 2.8rem);
+
+  color: #F2ECE2;
+
+  line-height: 1.45;
+}
+
+.quote span {
+  display: block;
+
+  margin-top: 1.6rem;
+
+  color: $accent-color;
+
+  font-size: .95rem;
+
+  letter-spacing: .35em;
+  text-transform: uppercase;
 }

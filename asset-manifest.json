@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/Car-shop/static/css/main.3b9050db.css",
-    "main.js": "/Car-shop/static/js/main.9f677af9.js",
+    "main.js": "/Car-shop/static/js/main.c0febc82.js",
     "static/media/maybach.png": "/Car-shop/static/media/maybach.63a789e1dbf17951e6f4.png",
     "static/media/cadillac.png": "/Car-shop/static/media/cadillac.655b30c3ee61cfb509da.png",
     "static/media/brabus.png": "/Car-shop/static/media/brabus.453f8427c3f58181df1f.png",
@@ -36,10 +36,10 @@
     "static/media/royal-suv-logo-dev.svg": "/Car-shop/static/media/royal-suv-logo-dev.56b61ae1b3d0d3a787953d7c589f02c1.svg",
     "index.html": "/Car-shop/index.html",
     "main.3b9050db.css.map": "/Car-shop/static/css/main.3b9050db.css.map",
-    "main.9f677af9.js.map": "/Car-shop/static/js/main.9f677af9.js.map"
+    "main.c0febc82.js.map": "/Car-shop/static/js/main.c0febc82.js.map"
   },
   "entrypoints": [
     "static/css/main.3b9050db.css",
-    "static/js/main.9f677af9.js"
+    "static/js/main.c0febc82.js"
   ]
 }

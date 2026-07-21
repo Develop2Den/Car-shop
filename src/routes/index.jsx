@@ -63,6 +63,6 @@ export const router = createBrowserRouter(
       }
   ],
   {
-      basename: "/Car-shop",
+      basename: "/royal-suv"
   }
 );
